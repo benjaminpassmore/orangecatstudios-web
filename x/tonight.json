@@ -5,7 +5,7 @@
   "batch": "tonight-catchup",
   "date": "2026-12-12",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-12T21:58:22-05:00",
+  "generated_at": "2026-12-12T22:00:12-05:00",
   "status": "approved",
   "post_count": 8,
   "posts": [
@@ -235,10 +235,8 @@
     }
   ],
   "checks": {
-    "ok": false,
-    "problems": [
-      "orangecat2048_merge-chain_loop_v1.mp4: URL returned 404"
-    ],
+    "ok": true,
+    "problems": [],
     "notes": []
   }
 }
