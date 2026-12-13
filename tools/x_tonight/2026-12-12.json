@@ -1,0 +1,15 @@
+{
+  "_comment": "Tonight catch-up batch for X, Sat Dec 12 2026. Replaces Saturday's daytime X slots. Captions are copied verbatim from /workspace/x-log/2026-12-12.md. Order alternates games.",
+  "date": "2026-12-12",
+  "replace_dates": ["2026-12-12"],
+  "posts": [
+    {"id": "2026-12-12-tonight-01", "time": "22:30", "game": "2048",      "source": "sat v1",   "media": ["sat_v1_2048-unfold_modern-dark_9x16.mp4"],      "caption": "one 2048. sixteen tiles inside 🐈 #2048game #puzzlegames"},
+    {"id": "2026-12-12-tonight-02", "time": "22:42", "game": "warmboard", "source": "past #1",  "media": ["warmboard_trailer_the-nine_v1.mp4"],            "caption": "nine numbers, one board 🐈 #sudoku #puzzlegames #indiegame"},
+    {"id": "2026-12-12-tonight-03", "time": "22:54", "game": "2048",      "source": "sat v4",   "media": ["sat_v4_2048-which-way-512_pink_9x16.mp4"],      "caption": "five-second dare: right or up, which one makes 512? 🐈 #2048game #puzzlegames"},
+    {"id": "2026-12-12-tonight-04", "time": "23:06", "game": "arrows",    "source": "sat v3",   "media": ["sat_v3_arrows-clear-the-board_cat_9x16.mp4"],   "caption": "every arrow leaves the way it points 🐈 #puzzlegames #logicpuzzle"},
+    {"id": "2026-12-12-tonight-05", "time": "23:18", "game": "2048",      "source": "past #2",  "media": ["orangecat2048_snake-unwinds_v1.mp4"],           "caption": "the ending first. then the ten swipes that got there 🐈 orange cat 2048. link in bio #2048 #2048game #puzzlegames #mobilegames #indiegame"},
+    {"id": "2026-12-12-tonight-06", "time": "23:30", "game": "warmboard", "source": "sat v2",   "media": ["sat_v2_warmboard-dare_lime_9x16.mp4"],          "caption": "ten-second dare: what goes in the highlighted square? 🐈 #sudoku #dailypuzzle"},
+    {"id": "2026-12-12-tonight-07", "time": "23:42", "game": "2048",      "source": "past #3",  "media": ["orangecat2048_merge-chain_loop_v1.mp4"],        "caption": "seven swipes, one 2048 🐈 #2048 #2048game #puzzlegames #mobilegames #indiegame"},
+    {"id": "2026-12-12-tonight-08", "time": "23:54", "game": "arrows",    "source": "past #4",  "media": ["arrows_which-one_9x16_v1.mp4"],                 "caption": "which arrow can slide off? 🐈 #puzzlegames #indiegame #mobilegames #logicpuzzle"}
+  ]
+}
