@@ -42,7 +42,7 @@ MAX_IMAGES = 4
 # (TikTok time), v3 at its 18:00 cross-post time.
 DEFAULT_TIMES = {"still": "10:00", "v1": "12:30", "v2": "10:00", "v4": "15:00", "v3": "18:00"}
 
-LINE = re.compile(r"^-\s+(?:today\s+)?(today|sun|mon|tue|wed|thu|fri|sat)\s+(still|v[1-4])\b(.*?):\s*([^|:\s][^|:]*?\.(?:mp4|png|jpe?g))\s*\|\s*[^|]*\|\s*caption:\s*(.*?)\s*\|\s*(video|images?)\b[^|]*\|", re.I)
+LINE = re.compile(r"^-\s+(?:today\s+)?(today|sun|mon|tue|wed|thu|fri|sat)\s+(still|v[1-4]|trailer-[a-z])\b(.*?):\s*([^|:\s][^|:]*?\.(?:mp4|png|jpe?g))\s*\|\s*[^|]*\|\s*caption:\s*(.*?)\s*\|\s*(video|images?)\b[^|]*\|", re.I)
 TIME = re.compile(r"(\d{1,2}):(\d{2})\s*(AM|PM)", re.I)
 
 

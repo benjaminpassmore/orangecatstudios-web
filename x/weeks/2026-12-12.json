@@ -5,21 +5,21 @@
   "week_start": "2026-12-12",
   "week_end": "2026-12-18",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-15T18:38:21-05:00",
+  "generated_at": "2026-12-16T19:58:25-05:00",
   "status": "approved",
-  "post_count": 38,
+  "post_count": 40,
   "posts_per_day": {
     "2026-12-12": 8,
     "2026-12-13": 5,
     "2026-12-14": 5,
     "2026-12-15": 5,
     "2026-12-16": 5,
-    "2026-12-17": 5,
+    "2026-12-17": 7,
     "2026-12-18": 5
   },
   "posts_per_batch": {
     "tonight-catchup": 8,
-    "week": 30
+    "week": 32
   },
   "posts": [
     {
@@ -846,6 +846,33 @@
       "batch": "week"
     },
     {
+      "id": "2026-12-17-trailer-a",
+      "date": "2026-12-17",
+      "slot": "trailer-a",
+      "scheduled_at": "2026-12-17T11:15:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "one rule: each arrow leaves the way it points. arrows is out friday 🐈 playorangecat.com #puzzlegames #logicpuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/A_arrows-trailer_one-rule_out-friday_9x16.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/A_arrows-trailer_one-rule_out-friday_9x16.mp4",
+          "bytes": 36308607,
+          "sha256": "b91659703aea28917ad0293cfbe2e2ae0dfb5d8ac4cb349396ae75146dcfeec3",
+          "mime": "video/mp4",
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 24.0,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac",
+          "alt_text": null
+        }
+      ],
+      "batch": "week"
+    },
+    {
       "id": "2026-12-17-v1",
       "date": "2026-12-17",
       "slot": "v1",
@@ -917,6 +944,33 @@
           "width": 1080,
           "height": 1920,
           "duration_s": 12.0,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac",
+          "alt_text": null
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2026-12-17-trailer-c",
+      "date": "2026-12-17",
+      "slot": "trailer-c",
+      "scheduled_at": "2026-12-17T19:30:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "tap, slide, clear. arrows is out tomorrow 🐈 playorangecat.com #puzzlegames #logicpuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/C_arrows-trailer_on-the-beat_out-tomorrow_9x16.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/C_arrows-trailer_on-the-beat_out-tomorrow_9x16.mp4",
+          "bytes": 34171508,
+          "sha256": "a509450db76fc500f4be219f698fcefde8271544cfa6559bb42f9a8b03ed284c",
+          "mime": "video/mp4",
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 22.6,
           "video_codec": "h264",
           "video_profile": "High",
           "pixel_format": "yuv420p",
