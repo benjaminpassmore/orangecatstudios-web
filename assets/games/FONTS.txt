@@ -1,0 +1,2 @@
+Space Grotesk and Lora, both SIL Open Font License 1.1 (https://openfontlicense.org).
+The same fonts the 2048, Arrows and Warmboard Sudoku apps use.
