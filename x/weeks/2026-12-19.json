@@ -351,7 +351,7 @@
           "mime": "video/mp4",
           "width": 1080,
           "height": 1920,
-          "duration_s": 16.0,
+          "duration_s": 16,
           "video_codec": "h264",
           "video_profile": "High",
           "pixel_format": "yuv420p",
@@ -508,7 +508,7 @@
           "mime": "video/mp4",
           "width": 1080,
           "height": 1920,
-          "duration_s": 13.0,
+          "duration_s": 13,
           "video_codec": "h264",
           "video_profile": "High",
           "pixel_format": "yuv420p",
@@ -758,7 +758,7 @@
       "scheduled_at": "2026-12-24T12:30:00-05:00",
       "time_source": "x_times",
       "type": "video",
-      "caption": "80 moves to 2048, one more real game 🐈 #2048game #puzzlegames",
+      "caption": "christmas eve warm-up: 80 moves to 2048 🐈 playorangecat.com #2048game #christmas",
       "media": [
         {
           "url": "https://playorangecat.com/p/6c0c7c0867b05c95/thu_v1_2048-last-80-moves_pink_9x16.mp4",
