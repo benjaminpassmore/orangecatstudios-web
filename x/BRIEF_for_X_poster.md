@@ -51,6 +51,9 @@ On Sun–Fri the still and v2 are both at 10:00 AM. That is intentional in the d
 
 - Weeks run Saturday to Friday. Ben approves the next week at his Friday 5–7 PM ET check-in, and the new manifest is published after that approval.
 - Pull once a week, on Saturday around 8 AM ET, before the first post. Use `x/latest.json`, and confirm `week_start` is that Saturday.
+- **Also re-pull every day, and again shortly before each posting slot** (10:00 AM, 12:30 PM, 3:00 PM and 6:00 PM ET). Midweek swaps, such as festive versions or schedule rebalances, are published to `x/latest.json` (and `x/weeks/<saturday>.json`) after the Saturday pull, and a once-a-week pull misses them.
+- On every re-pull, update any slot you have scheduled but not yet posted so it matches the current manifest: caption, media (check `sha256`) and `scheduled_at`. Add new ids, and drop ids that are no longer in the manifest (see section 6). Never change a post that has already gone out.
+- If a re-pull shows `week_start` changing to the next Saturday, schedule the new week's posts. If it still shows the previous week, keep that week's remaining unposted slots as they are and check again later.
 - If `week_start` is still the previous week, the new one isn't published yet. Retry every hour, and flag it if it's still missing by Saturday noon.
 - Re-pulling is safe. Ids are stable, so dedupe by `id`:
   - If an id is already scheduled or posted, skip it, unless its content changed (see section 6).
