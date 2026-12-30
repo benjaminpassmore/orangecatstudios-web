@@ -1,0 +1,949 @@
+{
+  "schema": 1,
+  "platform": "x",
+  "account": "@playorangecat",
+  "week_start": "2027-01-02",
+  "week_end": "2027-01-08",
+  "timezone": "America/New_York",
+  "generated_at": "2026-12-30T10:53:29-05:00",
+  "status": "approved",
+  "post_count": 35,
+  "posts_per_day": {
+    "2027-01-02": 5,
+    "2027-01-03": 5,
+    "2027-01-04": 5,
+    "2027-01-05": 5,
+    "2027-01-06": 5,
+    "2027-01-07": 5,
+    "2027-01-08": 5
+  },
+  "posts_per_batch": {
+    "tonight-catchup": 0,
+    "week": 35
+  },
+  "checks": {
+    "ok": true,
+    "problems": [],
+    "notes": [
+      "same time 2027-01-02T10:00:00-05:00: 2027-01-02-still, 2027-01-02-v2",
+      "same time 2027-01-03T10:00:00-05:00: 2027-01-03-still, 2027-01-03-v2",
+      "same time 2027-01-04T10:00:00-05:00: 2027-01-04-still, 2027-01-04-v2",
+      "same time 2027-01-05T10:00:00-05:00: 2027-01-05-still, 2027-01-05-v2",
+      "same time 2027-01-06T10:00:00-05:00: 2027-01-06-still, 2027-01-06-v2",
+      "same time 2027-01-07T10:00:00-05:00: 2027-01-07-still, 2027-01-07-v2",
+      "same time 2027-01-08T10:00:00-05:00: 2027-01-08-still, 2027-01-08-v2"
+    ]
+  },
+  "posts": [
+    {
+      "id": "2027-01-02-still",
+      "date": "2027-01-02",
+      "slot": "still",
+      "scheduled_at": "2027-01-02T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "image",
+      "caption": "first puzzle of the year. left or down: which one makes 512? 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/sat_2048-left-or-down-512_classic_slide1_4x5_2027-01-02.png",
+          "repo_path": "p/6c0c7c0867b05c95/sat_2048-left-or-down-512_classic_slide1_4x5_2027-01-02.png",
+          "bytes": 170199,
+          "sha256": "9614aade35ac686e94069fa43d18f23b2369decb318f8ff632e018d939432475",
+          "mime": "image/png",
+          "width": 1440,
+          "height": 1800,
+          "alt_text": null
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-02-v2",
+      "date": "2027-01-02",
+      "slot": "v2",
+      "scheduled_at": "2027-01-02T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "ten-second dare: what goes in the highlighted square? 🐈 playorangecat.com #sudoku #dailypuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/sat_v2_warmboard-dare_dark_9x16_2027-01-02.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/sat_v2_warmboard-dare_dark_9x16_2027-01-02.mp4",
+          "bytes": 25078361,
+          "sha256": "a6267da76525a2ea3f351ccb382662aab5e6781ebe6f14db1943c128d0644746",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 16.8,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-02-v1",
+      "date": "2027-01-02",
+      "slot": "v1",
+      "scheduled_at": "2027-01-02T12:30:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "up or right: which one makes 1024? 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/sat_v1_2048-which-way-1024_modern_9x16_2027-01-02.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/sat_v1_2048-which-way-1024_modern_9x16_2027-01-02.mp4",
+          "bytes": 24927828,
+          "sha256": "074435765597aeec4036b9b6b0f569a3aaa27ad917df1659eaaf7a1eb759f3d1",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 16.7,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-02-v4",
+      "date": "2027-01-02",
+      "slot": "v4",
+      "scheduled_at": "2027-01-02T15:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "watch a whole arrows board clear 🐈 playorangecat.com #puzzlegames #logicpuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/sat_v4_arrows-clear-the-board_cat_9x16_2027-01-02.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/sat_v4_arrows-clear-the-board_cat_9x16_2027-01-02.mp4",
+          "bytes": 17980448,
+          "sha256": "7e2108eb05edaadb32f29175f8903e7a03c93deeaca108d6460328dbc33631a2",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 12.0,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-02-v3",
+      "date": "2027-01-02",
+      "slot": "v3",
+      "scheduled_at": "2027-01-02T18:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "one square left: what goes in the highlighted square? 🐈 playorangecat.com #sudoku #dailypuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/sat_v3_warmboard-last-square_lime_9x16_2027-01-02.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/sat_v3_warmboard-last-square_lime_9x16_2027-01-02.mp4",
+          "bytes": 19892859,
+          "sha256": "1a16a6262aed14332f25d29ad4aa77ade63452a22fde6dedc6a8420d36b7f4cd",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 13.3,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-03-still",
+      "date": "2027-01-03",
+      "slot": "still",
+      "scheduled_at": "2027-01-03T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "image",
+      "caption": "this week's daily puzzles from warmboard sudoku. seven boards, one solution each 🐈 playorangecat.com #sudoku #dailypuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/sun_daily-puzzles-recap_dark_slide1_title_4x5_2027-01-03.png",
+          "repo_path": "p/6c0c7c0867b05c95/sun_daily-puzzles-recap_dark_slide1_title_4x5_2027-01-03.png",
+          "bytes": 305919,
+          "sha256": "712a9959d1a0acd7738ad0385a8a10a12b88931d521d86ec0eff17a533bcaea6",
+          "mime": "image/png",
+          "width": 1440,
+          "height": 1800,
+          "alt_text": null
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-03-v2",
+      "date": "2027-01-03",
+      "slot": "v2",
+      "scheduled_at": "2027-01-03T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "this week's daily puzzles in warmboard sudoku 🐈 playorangecat.com #sudoku #dailypuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/sun_v2_warmboard-week-recap_light_9x16_2027-01-03.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/sun_v2_warmboard-week-recap_light_9x16_2027-01-03.mp4",
+          "bytes": 24131149,
+          "sha256": "cbe326c248c323374684f3e1e1151fa50d61a72bebec154d8e08a9c80685728d",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 16.1,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-03-v1",
+      "date": "2027-01-03",
+      "slot": "v1",
+      "scheduled_at": "2027-01-03T12:30:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "swipe down: what's the biggest tile? 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/sun_v1_2048-biggest-tile_pink_9x16_2027-01-03.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/sun_v1_2048-biggest-tile_pink_9x16_2027-01-03.mp4",
+          "bytes": 19803591,
+          "sha256": "5ec944d2b7098a7ded79f859679ae482ff377d36a1829edd98cdeb57d536e74c",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 13.3,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-03-v4",
+      "date": "2027-01-03",
+      "slot": "v4",
+      "scheduled_at": "2027-01-03T15:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "a or b: which arrow can leave first? 🐈 playorangecat.com #puzzlegames #logicpuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/sun_v4_arrows-a-or-b-first_star_9x16_2027-01-03.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/sun_v4_arrows-a-or-b-first_star_9x16_2027-01-03.mp4",
+          "bytes": 25153541,
+          "sha256": "364d5778f4f609c3cba163313889a9fa9701ea88eda8ef3904f3d6deff4e5b0b",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 16.8,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-03-v3",
+      "date": "2027-01-03",
+      "slot": "v3",
+      "scheduled_at": "2027-01-03T18:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "left or down: which one makes 2048? 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/sun_v3_2048-which-way-2048_modern-dark_9x16_2027-01-03.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/sun_v3_2048-which-way-2048_modern-dark_9x16_2027-01-03.mp4",
+          "bytes": 25828375,
+          "sha256": "53931a17e5a52a45214a9644a28e7e922968affcf4223ede7e3c98492b706dbb",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 17.3,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-04-still",
+      "date": "2027-01-04",
+      "slot": "still",
+      "scheduled_at": "2027-01-04T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "image",
+      "caption": "a or b: which arrow can slide off right now? 🐈 playorangecat.com #puzzlegames #logicpuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/mon_arrows-a-or-b-slide-off_star_slide1_4x5_2027-01-04.png",
+          "repo_path": "p/6c0c7c0867b05c95/mon_arrows-a-or-b-slide-off_star_slide1_4x5_2027-01-04.png",
+          "bytes": 181816,
+          "sha256": "c21fded4516878184269e9e6444ef61e3839cd9f8aeb76a7d919c79c0ad930bb",
+          "mime": "image/png",
+          "width": 1440,
+          "height": 1800,
+          "alt_text": null
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-04-v2",
+      "date": "2027-01-04",
+      "slot": "v2",
+      "scheduled_at": "2027-01-04T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "nine boxes, one puzzle 🐈 playorangecat.com #sudoku #dailypuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/mon_v2_warmboard-nine-boxes_wooden_9x16_2027-01-04.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/mon_v2_warmboard-nine-boxes_wooden_9x16_2027-01-04.mp4",
+          "bytes": 19490210,
+          "sha256": "5236660f392f7c97468bc3b8706bef4672b064a7b52a737c5eb404124509e1b2",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 13.0,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-04-v1",
+      "date": "2027-01-04",
+      "slot": "v1",
+      "scheduled_at": "2027-01-04T12:30:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "swipe right: how many merges? 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/mon_v1_2048-how-many-merges_classic_9x16_2027-01-04.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/mon_v1_2048-how-many-merges_classic_9x16_2027-01-04.mp4",
+          "bytes": 21933983,
+          "sha256": "1cbca01eae1c9567670c8bd66eed3a590de7e9336b00832272e9244a53500e48",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 14.7,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-04-v4",
+      "date": "2027-01-04",
+      "slot": "v4",
+      "scheduled_at": "2027-01-04T15:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "one 2048. sixteen tiles inside 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/mon_v4_2048-unfold_lime_9x16_2027-01-04.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/mon_v4_2048-unfold_lime_9x16_2027-01-04.mp4",
+          "bytes": 22255478,
+          "sha256": "928649446d27d68f70a3287331ed2fd21187b97ce25d3bbd5d95123916ada3cd",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 14.9,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-04-v3",
+      "date": "2027-01-04",
+      "slot": "v3",
+      "scheduled_at": "2027-01-04T18:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "a or b: which arrow can slide off? 🐈 playorangecat.com #puzzlegames #logicpuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/mon_v3_arrows-a-or-b-slide-off_tree_9x16_2027-01-04.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/mon_v3_arrows-a-or-b-slide-off_tree_9x16_2027-01-04.mp4",
+          "bytes": 25921562,
+          "sha256": "601c3f43b16782bb63b6d782ea90577d1d41208e72d9bcde7996ea13a9965158",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 17.3,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-05-still",
+      "date": "2027-01-05",
+      "slot": "still",
+      "scheduled_at": "2027-01-05T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "image",
+      "caption": "ten-second dare: what goes in the highlighted square? 🐈 playorangecat.com #sudoku #dailypuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/tue_warmboard-dare_pink_slide1_4x5_2027-01-05.png",
+          "repo_path": "p/6c0c7c0867b05c95/tue_warmboard-dare_pink_slide1_4x5_2027-01-05.png",
+          "bytes": 240830,
+          "sha256": "c28fcee9cab447121147a11f5e350c12e3db8c52f70621034fa78aab6f813809",
+          "mime": "image/png",
+          "width": 1440,
+          "height": 1800,
+          "alt_text": null
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-05-v2",
+      "date": "2027-01-05",
+      "slot": "v2",
+      "scheduled_at": "2027-01-05T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "2 to 2048 in one corner 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/tue_v2_2048-climb_cats_9x16_2027-01-05.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/tue_v2_2048-climb_cats_9x16_2027-01-05.mp4",
+          "bytes": 21910336,
+          "sha256": "5fd235beac31736721cf9e40e314bdda22bcca5fd3d8fb42cc67c93408094c75",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 14.6,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-05-v1",
+      "date": "2027-01-05",
+      "slot": "v1",
+      "scheduled_at": "2027-01-05T12:30:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "one square left: what goes in the highlighted square? 🐈 playorangecat.com #sudoku #dailypuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/tue_v1_warmboard-last-square_cats_9x16_2027-01-05.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/tue_v1_warmboard-last-square_cats_9x16_2027-01-05.mp4",
+          "bytes": 19892868,
+          "sha256": "3af226f0cd89e5781de148fd9eda8f5a2f94f335ba793dfc5125568745e5f725",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 13.3,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-05-v4",
+      "date": "2027-01-05",
+      "slot": "v4",
+      "scheduled_at": "2027-01-05T15:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "watch a whole arrows board clear 🐈 playorangecat.com #puzzlegames #logicpuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/tue_v4_arrows-clear-the-board_fish_9x16_2027-01-05.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/tue_v4_arrows-clear-the-board_fish_9x16_2027-01-05.mp4",
+          "bytes": 15693783,
+          "sha256": "8ceb8f24c55bd7a53bc94eacd1424cfe2ccaf0745499318a5fed72828454190e",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 10.5,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-05-v3",
+      "date": "2027-01-05",
+      "slot": "v3",
+      "scheduled_at": "2027-01-05T18:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "right or up: which one makes 512? 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/tue_v3_2048-which-way-512_modern_9x16_2027-01-05.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/tue_v3_2048-which-way-512_modern_9x16_2027-01-05.mp4",
+          "bytes": 24927830,
+          "sha256": "892dfc610c274157bf40316705eae9210d8574d51e908944a816cd98501c34a0",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 16.7,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-06-still",
+      "date": "2027-01-06",
+      "slot": "still",
+      "scheduled_at": "2027-01-06T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "image",
+      "caption": "swipe left: how many merges? 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/wed_2048-how-many-merges_lime_slide1_4x5_2027-01-06.png",
+          "repo_path": "p/6c0c7c0867b05c95/wed_2048-how-many-merges_lime_slide1_4x5_2027-01-06.png",
+          "bytes": 173681,
+          "sha256": "a22ee62d8ae4f019870c6df089dc99ebb5317127093a22fc945ce10616b7d53f",
+          "mime": "image/png",
+          "width": 1440,
+          "height": 1800,
+          "alt_text": null
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-06-v2",
+      "date": "2027-01-06",
+      "slot": "v2",
+      "scheduled_at": "2027-01-06T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "a daily puzzle solved from start to finish 🐈 playorangecat.com #sudoku #dailypuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/wed_v2_warmboard-solve_pink_9x16_2027-01-06.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/wed_v2_warmboard-solve_pink_9x16_2027-01-06.mp4",
+          "bytes": 17357622,
+          "sha256": "ff62bda2cafee37c7a06e7515c85c4d9ce41af301dd39e11dcbb38271f1eb44a",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 11.6,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-06-v1",
+      "date": "2027-01-06",
+      "slot": "v1",
+      "scheduled_at": "2027-01-06T12:30:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "right or down: which one makes 256? 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/wed_v1_2048-which-way-256_lime_9x16_2027-01-06.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/wed_v1_2048-which-way-256_lime_9x16_2027-01-06.mp4",
+          "bytes": 24927796,
+          "sha256": "cb43620a0f68b00fb8c0cd212a721e1796040e082a9471868db870cfa14ab610",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 16.7,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-06-v4",
+      "date": "2027-01-06",
+      "slot": "v4",
+      "scheduled_at": "2027-01-06T15:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "a or b: which arrow leaves last? 🐈 playorangecat.com #puzzlegames #logicpuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/wed_v4_arrows-a-or-b-last_paw_9x16_2027-01-06.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/wed_v4_arrows-a-or-b-last_paw_9x16_2027-01-06.mp4",
+          "bytes": 25459442,
+          "sha256": "fb859903be1b7088d4ba9d4eb3c8ef3852d3a399c4a630186435d353659c454d",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 17.0,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-06-v3",
+      "date": "2027-01-06",
+      "slot": "v3",
+      "scheduled_at": "2027-01-06T18:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "left or up: which one makes 256? 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/wed_v3_2048-choice-256_pink_9x16_2027-01-06.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/wed_v3_2048-choice-256_pink_9x16_2027-01-06.mp4",
+          "bytes": 24927774,
+          "sha256": "52822c34a873b6af0655944f9ced13a35c9b430e1fcad998b8aa905a9fb066ff",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 16.7,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-07-still",
+      "date": "2027-01-07",
+      "slot": "still",
+      "scheduled_at": "2027-01-07T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "image",
+      "caption": "how many arrows can slide off right now? 🐈 playorangecat.com #puzzlegames #logicpuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/thu_arrows-how-many-slide-off_fish_slide1_4x5_2027-01-07.png",
+          "repo_path": "p/6c0c7c0867b05c95/thu_arrows-how-many-slide-off_fish_slide1_4x5_2027-01-07.png",
+          "bytes": 149828,
+          "sha256": "d394b9fb857565b5e5ae711868b10d0dc1b772188839a75f6de7a2757975dbd9",
+          "mime": "image/png",
+          "width": 1440,
+          "height": 1800,
+          "alt_text": null
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-07-v2",
+      "date": "2027-01-07",
+      "slot": "v2",
+      "scheduled_at": "2027-01-07T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "every merge gets heavier 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/thu_v2_2048-every-merge-heavier_modern-dark_9x16_2027-01-07.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/thu_v2_2048-every-merge-heavier_modern-dark_9x16_2027-01-07.mp4",
+          "bytes": 19006641,
+          "sha256": "27746d8532dfaa2b5f502bfdd73b1bd674b2b3d88499e38a11d6923dfc661319",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 12.7,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-07-v1",
+      "date": "2027-01-07",
+      "slot": "v1",
+      "scheduled_at": "2027-01-07T12:30:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "down or left: which one makes 128? 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/thu_v1_2048-which-way-128_cats_9x16_2027-01-07.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/thu_v1_2048-which-way-128_cats_9x16_2027-01-07.mp4",
+          "bytes": 24927780,
+          "sha256": "761fc0acd941c5e7300ab75901e3a1a6060564e166aae1255ae3de6cedaddce0",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 16.7,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-07-v4",
+      "date": "2027-01-07",
+      "slot": "v4",
+      "scheduled_at": "2027-01-07T15:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "nine boxes, one puzzle 🐈 playorangecat.com #sudoku #dailypuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/thu_v4_warmboard-nine-boxes_dark_9x16_2027-01-07.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/thu_v4_warmboard-nine-boxes_dark_9x16_2027-01-07.mp4",
+          "bytes": 19479746,
+          "sha256": "5b53e9bf5d5dee0472a04aedcad8b6aa56cd38fda41aa2503f38750887a67461",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 13.0,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-07-v3",
+      "date": "2027-01-07",
+      "slot": "v3",
+      "scheduled_at": "2027-01-07T18:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "a or b: which arrow can leave first? 🐈 playorangecat.com #puzzlegames #logicpuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/thu_v3_arrows-a-or-b-first_heart_9x16_2027-01-07.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/thu_v3_arrows-a-or-b-first_heart_9x16_2027-01-07.mp4",
+          "bytes": 24848542,
+          "sha256": "7d09be631ada4b363e0717af2f79da024fd84f23c9f2442b09fdfec2b8f0a79c",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 16.6,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-08-still",
+      "date": "2027-01-08",
+      "slot": "still",
+      "scheduled_at": "2027-01-08T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "image",
+      "caption": "ten-second dare: what goes in the highlighted square? 🐈 playorangecat.com #sudoku #dailypuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/fri_warmboard-dare_wooden_slide1_4x5_2027-01-08.png",
+          "repo_path": "p/6c0c7c0867b05c95/fri_warmboard-dare_wooden_slide1_4x5_2027-01-08.png",
+          "bytes": 1769286,
+          "sha256": "51f40f7ccb946cb241b3bcf09aebe5cf89766d173c2f768b7e64588dbc722b3c",
+          "mime": "image/png",
+          "width": 1440,
+          "height": 1800,
+          "alt_text": null
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-08-v2",
+      "date": "2027-01-08",
+      "slot": "v2",
+      "scheduled_at": "2027-01-08T10:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "the last 80 moves to 2048 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/fri_v2_2048-last-80-moves_modern_9x16_2027-01-08.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/fri_v2_2048-last-80-moves_modern_9x16_2027-01-08.mp4",
+          "bytes": 26801594,
+          "sha256": "b6dcda7c4140273dd703072c7cccae30231fd634a47e0be5b4308d86cfb990f2",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 17.8,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-08-v1",
+      "date": "2027-01-08",
+      "slot": "v1",
+      "scheduled_at": "2027-01-08T12:30:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "up or left: which one makes 64? 🐈 playorangecat.com #2048game #puzzlegames",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/fri_v1_2048-which-way-64_classic_9x16_2027-01-08.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/fri_v1_2048-which-way-64_classic_9x16_2027-01-08.mp4",
+          "bytes": 24927819,
+          "sha256": "8f327550e61035a0ff37b26e33d2bfd85b803da8c993eaa89084d2b2c5840d5f",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 16.7,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-08-v4",
+      "date": "2027-01-08",
+      "slot": "v4",
+      "scheduled_at": "2027-01-08T15:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "watch a whole arrows board clear 🐈 playorangecat.com #puzzlegames #logicpuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/fri_v4_arrows-clear-the-board_star_9x16_2027-01-08.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/fri_v4_arrows-clear-the-board_star_9x16_2027-01-08.mp4",
+          "bytes": 16913409,
+          "sha256": "fe149bfeaeb8c03a95dc022808152aa599510bd882f56bfc55f0e11455541f9b",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 11.3,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    },
+    {
+      "id": "2027-01-08-v3",
+      "date": "2027-01-08",
+      "slot": "v3",
+      "scheduled_at": "2027-01-08T18:00:00-05:00",
+      "time_source": "x-log",
+      "type": "video",
+      "caption": "one square left: what goes in the highlighted square? 🐈 playorangecat.com #sudoku #dailypuzzle",
+      "media": [
+        {
+          "url": "https://playorangecat.com/p/6c0c7c0867b05c95/fri_v3_warmboard-last-square_light_9x16_2027-01-08.mp4",
+          "repo_path": "p/6c0c7c0867b05c95/fri_v3_warmboard-last-square_light_9x16_2027-01-08.mp4",
+          "bytes": 19892806,
+          "sha256": "535f6179d915fdaacb471d5ed734e931ce20d4c4f3bea1b3a7e2054288fea756",
+          "mime": "video/mp4",
+          "alt_text": null,
+          "width": 1080,
+          "height": 1920,
+          "duration_s": 13.3,
+          "video_codec": "h264",
+          "video_profile": "High",
+          "pixel_format": "yuv420p",
+          "audio_codec": "aac"
+        }
+      ],
+      "batch": "week"
+    }
+  ]
+}
